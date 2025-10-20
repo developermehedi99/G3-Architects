@@ -91,3 +91,18 @@ main{
 .fea-yell{
     color: #FF900E;
 }
+
+/* footer */
+footer p{
+    text-align: center;
+}
+
+/* overflow */
+.box{
+    border: 3px solid rebeccapurple;
+    width: 400px;
+    height: 200px;
+}
+#box-1{
+    overflow: scroll;
+}
