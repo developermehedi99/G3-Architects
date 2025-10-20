@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+.work-sans-font {
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+/* shared styles */
+.flex{
+    display: flex;
+}
+
+.bg-yellow-light{
+    background-color: rgba(255, 144, 14, 0.1);
+}
+.dark-2{
+    color: #424242;
+}
+.dark-3{
+    color: #727272;
+}
+.dark-1{
+    color: #131313;
+}
+
+/* navbar style */
+.main-nav{
+    justify-content: space-between;
+}
+
+li{
+    list-style: none;
+    margin-right: 30px;
+}
+li .nav-links{
+    text-decoration: none;
+    font-size: 18px;
+    color: #424242;
+}
+
+.main-nav, .banner{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+/* banner style */
+.banner-content{
+    max-width: 868px;
+    text-align: center;
+    margin: 0 auto;
+    margin-bottom: 50px;
+}
+.bnr-title{
+    font-size: 4rem;
+    font-weight: 700;
+}
+.primary-btn{
+    background: #FF900E;
+    color: white;
+    padding: 20px 25px;
+    font-size: 1.25rem;
+    font-weight: 500;
+    border-radius: 8px;
+    border: none;
+}
+.banner-image{
+    max-width: 100%;
+}
+
+/* main ........ */
+main{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.teams-feature{
+    align-items: center;
+    margin: 80px 0;
+}
+.images-sec{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.feature-sec{
+    max-width: 530px;
+    margin-left: 60px;
+}
+.fea-yell{
+    color: #FF900E;
+}
